@@ -18,7 +18,7 @@ winget install --id Microsoft.msodbcsql.18 --exact
 SQL Server 2016 SP1 or newer works, in any edition. To browse the database, also install
 [SQL Server Management Studio](https://learn.microsoft.com/ssms/install/install) (SSMS).
 
-**2. Get the code** (this repository is private, so sign in with an account that has access):
+**2. Get the code:**
 
 ```powershell
 git clone https://github.com/xeeshan-zs/community-service-society-management-system.git
@@ -63,7 +63,7 @@ The diagram is also in [`docs/erd.svg`](docs/erd.svg), which stays sharp at any 
 | Test scripts | `testcases.sql`, `tests_for_stored_procedures.sql` | For SSMS. Statements marked as failing are meant to show an error |
 
 To build the database in SSMS without the app, run files `01` to `04` in order. **File `01` deletes any existing
-`css_management` database first.** `db files/original/` keeps the first version of the scripts, written for MySQL.
+`css_management` database first.**
 
 ## Showing it
 
@@ -100,6 +100,6 @@ These numbers are for fresh sample data.
 | `setup_db.py` | Creates or resets the database |
 | `demo_cases.py` | The checks on the DB Demo page |
 | `test_app.py` | Automated tests |
-| `project proposal/` | The original proposal |
+| `docs/` | The ERD as PNG and SVG |
 
 Made by Muhammad Shayan Sarfraz, Taha Ahmed, Laiba Batool and Noor Fatima for the Database Systems course.
